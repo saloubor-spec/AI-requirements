@@ -1,0 +1,50 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: french fries
+  1: biscuit
+  2: ice cream
+  3: cake
+  4: almond
+  5: egg
+  6: strawberry
+  7: cherry
+  8: blueberry
+  9: lemon
+  10: grape
+  11: orange
+  12: steak
+  13: pork
+  14: chicken duck
+  15: sausage
+  16: fried meat
+  17: sauce
+  18: fish
+  19: shrimp
+  20: bread
+  21: corn
+  22: pasta
+  23: noodles
+  24: rice
+  25: pie
+  26: potato
+  27: cauliflower
+  28: tomato
+  29: spring onion
+  30: lettuce
+  31: cucumber
+  32: carrot
+  33: asparagus
+  34: broccoli
+  35: celery stick
+  36: cilantro mint
+  37: cabbage
+  38: onion
+  39: pepper
+  40: green beans
+  41: French beans
+  42: shiitake
+  43: white button mushroom
+  44: other ingredients

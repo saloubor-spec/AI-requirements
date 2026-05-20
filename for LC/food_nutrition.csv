@@ -1,0 +1,46 @@
+id,class_name,kcal_per_100g,protein_g,carbs_g,fat_g,fiber_g,serving_size_g,notes
+0,french fries,312,3.4,41.4,14.7,3.8,150,Deep-fried; values for fast-food style
+1,biscuit,417,7.4,62.3,14.6,2.3,30,Dry biscuit/cracker type
+2,ice cream,207,3.5,23.6,11.0,0.5,100,Full-fat vanilla base
+3,cake,347,4.8,52.0,13.5,1.2,80,Average sponge/layer cake
+4,almond,579,21.2,21.6,49.9,12.5,30,Raw almonds
+5,egg,155,12.6,1.1,10.6,0.0,60,Whole egg, raw/boiled
+6,strawberry,32,0.7,7.7,0.3,2.0,150,Fresh strawberries
+7,cherry,63,1.1,16.0,0.2,2.1,100,Fresh sweet cherries
+8,blueberry,57,0.7,14.5,0.3,2.4,100,Fresh blueberries
+9,lemon,29,1.1,9.3,0.3,2.8,60,Whole lemon flesh
+10,grape,67,0.6,17.2,0.4,0.9,100,Fresh seedless grapes
+11,orange,47,0.9,11.8,0.1,2.4,130,Fresh orange flesh
+12,steak,271,26.1,0.0,17.7,0.0,200,Grilled beef steak (ribeye avg)
+13,pork,242,27.3,0.0,14.0,0.0,180,Cooked pork loin
+14,chicken duck,239,27.1,0.0,14.0,0.0,180,Mixed; roasted chicken avg
+15,sausage,301,11.7,2.7,27.0,0.0,80,Pork sausage cooked
+16,fried meat,290,22.0,5.0,20.0,0.3,150,Generic fried meat cutlet
+17,sauce,95,1.5,12.0,4.5,0.8,30,Generic mixed sauce (tomato/cream avg)
+18,fish,136,20.1,0.0,5.4,0.0,150,White fish fillet, cooked avg
+19,shrimp,99,24.0,0.2,0.3,0.0,100,Boiled/steamed shrimp
+20,bread,265,9.0,49.0,3.2,2.7,60,White wheat bread
+21,corn,86,3.3,19.0,1.4,2.7,150,Sweet corn kernels, cooked
+22,pasta,158,5.8,31.0,0.9,1.8,200,Cooked pasta (spaghetti/penne)
+23,noodles,138,4.5,25.0,2.1,1.0,200,Cooked wheat noodles
+24,rice,130,2.7,28.2,0.3,0.4,200,White rice, cooked
+25,pie,260,4.5,31.0,13.5,1.5,120,Average savory/sweet pie slice
+26,potato,77,2.0,17.5,0.1,2.2,200,Boiled potato
+27,cauliflower,25,1.9,5.0,0.3,2.0,150,Raw/steamed cauliflower
+28,tomato,18,0.9,3.9,0.2,1.2,120,Fresh tomato
+29,spring onion,32,1.8,7.3,0.2,2.6,30,Raw spring onion/scallion
+30,lettuce,15,1.4,2.9,0.2,1.3,80,Raw lettuce leaves
+31,cucumber,15,0.7,3.6,0.1,0.5,120,Fresh cucumber
+32,carrot,41,0.9,9.6,0.2,2.8,100,Raw carrot
+33,asparagus,20,2.2,3.9,0.1,2.1,100,Cooked asparagus
+34,broccoli,34,2.8,6.6,0.4,2.6,150,Raw/steamed broccoli
+35,celery stick,16,0.7,3.0,0.2,1.6,80,Raw celery
+36,cilantro mint,23,2.1,3.7,0.5,2.8,10,Fresh herb garnish; small qty
+37,cabbage,25,1.3,5.8,0.1,2.5,150,Raw green cabbage
+38,onion,40,1.1,9.3,0.1,1.7,80,Raw yellow onion
+39,pepper,31,1.0,6.0,0.3,2.1,120,Bell pepper, mixed colors avg
+40,green beans,31,1.8,7.1,0.1,3.4,100,Cooked green beans
+41,French beans,35,2.0,7.9,0.2,3.3,100,Similar to green beans; haricots verts
+42,shiitake,34,2.2,6.8,0.5,2.5,80,Cooked shiitake mushroom
+43,white button mushroom,22,3.1,3.3,0.3,1.0,80,Raw white mushroom
+44,other ingredients,50,2.0,7.0,1.5,1.0,100,Fallback average for unknown items
